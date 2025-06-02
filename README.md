@@ -1,5 +1,16 @@
 # zellij-nav.nvim
 
+
+# IMPORTANT
+
+This plugins was developed and mainteined by [swaits](https://git.sr.ht/~swaits/zellij-nav.nvim)
+I've forked this repository because sometimes that url can be blocked in some networks. 
+
+Maybe in future I'll make some changes in this project as well...
+
+
+
+
 This is a Neovim plugin that integrates window navigation with
 [zellij](https://github.com/zellij-org/zellij).
 
